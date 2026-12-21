@@ -1,6 +1,6 @@
 cask "dictate-wizard" do
-  version "2.0.1"
-  sha256 "7b54d83cc16dae28e9a3427cbfc3ee95a2251f6f6a50311f2aa7dfab439ddf10"
+  version "2.1.0"
+  sha256 "d098064e74a252ee8571e78f4af72239499e989dba58cc8a22b22ac3bcb27589"
 
   url "https://dictatewizard.com/downloads/DictateWizard-#{version}-universal.dmg"
   name "DictateWizard"
